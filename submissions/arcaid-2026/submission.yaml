@@ -1,0 +1,46 @@
+# ============================================================
+# ARC Prize Community Leaderboard — Submission Template
+# ============================================================
+
+name: "ARCAID-2026"
+
+authors:
+  - name: "Shehab Anwer"
+    affiliation: "The Adimension"
+    url: "https://www.theadimension.com"
+    twitter: "ShehabAnwer"
+    linkedin: "ShehabAnwerMD"
+    scholar: "https://scholar.google.com/citations?user=W-rpYiUAAAAJ"
+    github: "habanwer"
+  - name: "The Adimension"
+    affiliation: "The Adimension"
+    url: "https://www.theadimension.com"
+    twitter: "TheAdimension"
+    linkedin: "TheAdimension"
+    github: "The-Adimension"
+
+citation: "Anwer, S. (2026). ARCAID-2026: Datafication on ARC Prize 2026. The Adimension. https://github.com/The-Adimension/ARCAID-2026"
+
+description: >
+  Modular datafication layers (screen lexicon and probe-first spending governor) added to Daniel Franzen’s Milestone 2 agent (built on Tufa Labs’ Duck harness). Tested with controlled paired cold-start level trials against a measured noise floor. Screen lexicon showed no detectable gain; the spending ledger produced a modest improvement. Interactive site: https://arcaid2026.theadimension.com/
+
+code_url: "https://github.com/The-Adimension/ARCAID-2026"
+
+paper_url: "https://www.kaggle.com/competitions/arc-prize-2026-paper-track/writeups/arcaid-2026"
+twitter_url: "https://x.com/ShehabAnwer/status/2120042866172936689"
+
+versions:
+  - version: "1.0"
+    date: 2026-11-09
+    changes: "Initial public release with controlled ablations on ARC-AGI-3 and transfer demonstration on ARC-AGI-2."
+    models:
+      - name: "Qwen3.8-Flash-Next (via Franzen Milestone 2 / Duck harness)"
+    scores:
+      - benchmark: "arc-agi-2"
+        score: 10.83
+        set: "public"
+      # ARC-AGI-3 scorecard_url omitted until an official Competition Mode scorecard exists.
+      # Uncomment and fill in when you have one:
+      # - benchmark: "arc-agi-3"
+      #   scorecard_url: "https://arcprize.org/scorecards/YOUR-CARD-ID"
+      #   set: "public"
