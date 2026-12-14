@@ -1,0 +1,31 @@
+name: "ChromaMirror-Hub + CycleARC"
+
+authors:
+  - name: "Harish Santhanalakshmi Ganesan"
+    affiliation: "Independent"
+    github: "https://github.com/harishsg993010"
+
+description: >
+  Pure-scratch multi-pair Hub-and-Spoke looped AR transformer combining 4D HeadSplit-MirrorRoPE
+  (dedicated mirror anti-RoPE and scale-normalized fractional RoPE heads at zero extra parameters),
+  cross-pair FlashAttention-2 native same-color QK channels (FlashColor-QK), and CycleARC
+  zero-parameter forward-inverse cycle-consistency verification over multi-view equivariant
+  test-time training (LOO-TTT), DFS branching, and multi-pixel posterior repair.
+
+code_url: "https://github.com/harishsg993010/chromamirror-arc"
+
+versions:
+  - version: "1.0"
+    date: "2026-12-14"
+    changes: "Initial submission: 29.4M ChromaMirror-Hub + CycleARC dual-checkpoint multi-snapshot ensemble on all 400 ARC-AGI-1 and 120 ARC-AGI-2 public eval tasks (strictly leak-free)"
+    models:
+      - name: "ChromaMirror-Hub + CycleARC (29.4M params, trained from scratch)"
+    scores:
+      - benchmark: "arc-agi-1"
+        score: 71.50
+        set: "public"
+        cost: 46.17
+      - benchmark: "arc-agi-2"
+        score: 11.81
+        set: "public"
+        cost: 34.72
