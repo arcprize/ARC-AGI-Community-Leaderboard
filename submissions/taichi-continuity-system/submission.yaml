@@ -1,0 +1,16 @@
+name: Taichi Continuity System
+authors:
+  - name: Taichi
+    links:
+      - https://backshield.jp/
+description: Owned external memory connects a field agent, a second intelligence, and human strategy changes across trials.
+code_url: https://github.com/kutaiyi656-sudo/taichi-continuity-system
+versions:
+  - version: "1.0"
+    date: "2026-12-20"
+    models:
+      - name: Muse Spark
+    scores:
+      - benchmark: arc-agi-3
+        set: public
+        scorecard_url: https://arcprize.org/scorecards/d77a82bc-9753-4a5d-8d7d-f18c01c6b657
