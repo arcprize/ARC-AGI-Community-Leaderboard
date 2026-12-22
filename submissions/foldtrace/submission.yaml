@@ -1,0 +1,21 @@
+name: "FoldTrace"
+authors:
+  - name: "infinity0823"
+    github: "https://github.com/plasticmemories-0823"
+description: >
+  FoldTrace searches for exact grid programs and groups them by how they behave
+  on unlabeled perturbations of visible inputs. With a demonstration omitted,
+  a program family earns extra support only if it recovers both the missing
+  output and the same predictions on all queries. A joint selector budgets
+  distinct guesses per query.
+code_url: "https://github.com/plasticmemories-0823/foldtrace"
+versions:
+  - version: "1.0.0"
+    date: 2026-12-22
+    changes: "Initial CPU solver. Public ARC-AGI-1, at most two guesses per input for the reported score."
+    models:
+      - name: "FoldTrace symbolic program search"
+    scores:
+      - benchmark: "arc-agi-1"
+        score: 20.25
+        set: "public"
