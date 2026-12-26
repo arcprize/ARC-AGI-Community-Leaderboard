@@ -2,7 +2,7 @@
 
 NAES-T1 is a 324,096-weight ternary policy network by STARGA, Inc. It plays ARC-AGI-3 games from the rendered 64 x 64 frame: one forward pass per move, closed loop, frame in, move out. Its inference is integer-only and is written in MIND, a public deterministic compiler.
 
-Code: <https://github.com/star-ga/naes-t1> (Apache-2.0). Article: <https://star.ga/research/naes-t1>. Live demo: <https://mindlang.dev/demo/naes-t1/>. Model: <https://huggingface.co/star-ga/naes-t1>. Kaggle: <https://www.kaggle.com/code/cputer/naes-t1-arc-agi-3>. Video: <https://youtu.be/gFOnDSJ8E2g>. Paper: submitted to arXiv; we add the link here when arXiv lists it. STARGA: <https://star.ga>. MIND: <https://mindlang.dev> (compiler source: <https://github.com/star-ga/mind>).
+Code: <https://github.com/star-ga/naes-t1> (Apache-2.0). Article: <https://star.ga/research/naes-t1>. Live demo: <https://mindlang.dev/demo/naes-t1/>. Model: <https://huggingface.co/star-ga/naes-t1>. Kaggle: <https://www.kaggle.com/code/cputer/naes-t1-arc-agi-3>. Video: <https://youtu.be/gFOnDSJ8E2g>. Paper: <https://doi.org/10.5281/zenodo.25586696>. STARGA: <https://star.ga>. MIND: <https://mindlang.dev> (compiler source: <https://github.com/star-ga/mind>).
 
 ## Determinism
 
